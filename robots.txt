@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thinkcraft-iota.vercel.app/sitemap.xml
